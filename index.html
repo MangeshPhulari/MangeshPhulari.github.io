@@ -2,614 +2,934 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mangesh Phulari — Cybersecurity & Full-Stack Developer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+    <title>Mangesh Phulari — Penetration Tester | VAPT Analyst | Cybersecurity Analyst</title>
     <meta name="description"
-        content="Aspiring Penetration Tester (eJPT Pursuing) | Web Security & Vulnerability Assessment | Full-Stack Developer | Python (Django, Flask) & JavaScript">
+        content="Portfolio of Mangesh Phulari — eJPT & CRTA certified Penetration Tester, VAPT Analyst, and Cybersecurity Analyst specializing in OWASP Top 10, API security, PoC exploitation, and CVSS reporting.">
     <meta name="keywords"
-        content="Mangesh Phulari, Cybersecurity, Penetration Testing, VAPT, Full-Stack Developer, Django, Flask, Python, eJPT">
-    <meta name="author" content="Mangesh Phulari">
+        content="Mangesh Phulari, Penetration Tester, VAPT Analyst, Cybersecurity Analyst, eJPT, CRTA, OWASP Top 10, Red Team, Pune">
+    <meta property="og:title" content="Mangesh Phulari — Penetration Tester & VAPT Analyst">
+    <meta property="og:description"
+        content="eJPT & CRTA certified Cybersecurity Professional specializing in web application & network VAPT, MITRE ATT&CK, PoC exploitation, and remediation reporting.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link href="Profile.png" rel="icon" type="image/png">
+
+    <!-- Fonts: Space Grotesk (Expressive Grotesk), Plus Jakarta Sans (Body), JetBrains Mono (Telemetry) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+
+    <!-- Main Stylesheet -->
+    <link href="style.css" rel="stylesheet">
 </head>
 
-<body>
-    <!-- Particle Canvas Background -->
-    <canvas id="particle-canvas"></canvas>
+<body class="panel-open">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>MP<span class="logo-bracket">/&gt;</span>
-            </a>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#hero" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#certifications" class="nav-link">Certs</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+    <!-- Top Telemetry Anchor Bar (Desktop) -->
+    <header class="top-anchor-bar" aria-label="Section navigation bar">
+        <a href="#hero" class="brand-slot">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono-2">MANGESH_PHULARI // VAPT</span>
+            <span class="underline" aria-hidden="true"></span>
+        </a>
+
+        <nav class="anchor-nav" aria-label="Section progress">
+            <ul class="anchor-list">
+                <li><a href="#hero" class="anchor-link active" data-section="hero">00.INIT</a></li>
+                <li><a href="#about" class="anchor-link" data-section="about">01.PROFILE</a></li>
+                <li><a href="#experience" class="anchor-link" data-section="experience">02.EXPERIENCE</a></li>
+                <li><a href="#projects" class="anchor-link" data-section="projects">03.PROJECTS</a></li>
+                <li><a href="#skills" class="anchor-link" data-section="skills">04.ARSENAL</a></li>
+                <li><a href="#credentials" class="anchor-link" data-section="credentials">05.CREDENTIALS</a></li>
+                <li><a href="#contact" class="anchor-link" data-section="contact">06.CONTACT</a></li>
             </ul>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-                <span class="hamburger"></span>
-            </button>
+            <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+        </nav>
+
+        <button type="button" class="panel-toggle-tab" id="panel-toggle-btn" aria-expanded="true"
+            aria-controls="telemetry-panel">
+            <span class="tab-label mono-2">RECON_STREAM.log</span>
+            <span class="tab-chevron" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </span>
+            <span class="underline" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <!-- Right-Side Collapsible Live Recon / Telemetry Panel -->
+    <aside class="telemetry-panel" id="telemetry-panel" aria-label="Live security telemetry stream">
+        <div class="telemetry-inner">
+            <div class="telemetry-header">
+                <div class="telemetry-meta">
+                    <span class="badge-live mono-2"><span class="pulse"></span> LIVE STREAM</span>
+                    <span class="mono-2 muted" id="telemetry-context">CONTEXT: INIT_RECON</span>
+                </div>
+                <span class="mono-2 muted" id="telemetry-target">TARGET: 127.0.0.1</span>
+            </div>
+
+            <div class="telemetry-body" id="telemetry-body">
+                <div class="line-numbers" id="telemetry-lines" aria-hidden="true"></div>
+                <pre class="telemetry-code"><code id="telemetry-code"></code></pre>
+            </div>
+
+            <div class="telemetry-footer">
+                <span class="mono-2 muted">eJPT · CRTA · OWASP</span>
+                <a href="./assets/Resume/MangeshPhulari_Resume.pdf" download="MangeshPhulari_Resume.pdf"
+                    class="mono-2 telemetry-dl">
+                    GET CV.PDF ↗
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Mobile Top Header & Drawer -->
+    <div class="mobile-header">
+        <div class="mobile-bar">
+            <a href="#hero" class="mobile-brand">
+                <span class="brand-chip">MP</span>
+                <span class="mono-1">Mangesh Phulari</span>
+            </a>
+            <div class="mobile-actions">
+                <a href="./assets/Resume/MangeshPhulari_Resume.pdf" download="MangeshPhulari_Resume.pdf"
+                    class="mobile-cv-pill mono-2">CV</a>
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false"
+                    aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+                    <span class="menu-lines" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+        <nav class="mobile-drawer-sheet" aria-label="Mobile navigation">
+            <div class="mobile-drawer-head">
+                <span class="mono-2 muted">// NAVIGATION INDEX</span>
+                <span class="mono-2 accent">PUNE, MH · IN</span>
+            </div>
+            <ul class="mobile-nav-list">
+                <li><a href="#hero" class="mobile-nav-link"><span>00. Overview</span><span
+                            class="mono-2">INIT</span></a></li>
+                <li><a href="#about" class="mobile-nav-link"><span>01. Profile &amp; Approach</span><span
+                            class="mono-2">VAPT</span></a></li>
+                <li><a href="#experience" class="mobile-nav-link"><span>02. Experience</span><span class="mono-2">3
+                            ROLES</span></a></li>
+                <li><a href="#projects" class="mobile-nav-link"><span>03. Projects &amp; Labs</span><span
+                            class="mono-2">POC</span></a></li>
+                <li><a href="#skills" class="mobile-nav-link"><span>04. Technical Arsenal</span><span
+                            class="mono-2">STACK</span></a></li>
+                <li><a href="#credentials" class="mobile-nav-link"><span>05. Certifications &amp; Edu</span><span
+                            class="mono-2">eJPT/CRTA</span></a></li>
+                <li><a href="#contact" class="mobile-nav-link"><span>06. Contact</span><span
+                            class="mono-2">DISPATCH</span></a></li>
+            </ul>
+            <div class="mobile-drawer-cta">
+                <a href="./assets/Resume/MangeshPhulari_Resume.pdf" download="MangeshPhulari_Resume.pdf"
+                    class="btn-cyber btn-filled full-width">
+                    <span class="btn-icon">↓</span>
+                    <span>Download Resume (PDF)</span>
+                </a>
+                <div class="mobile-socials">
+                    <a href="https://www.linkedin.com/in/mangesh-phulari24/" target="_blank" rel="noopener noreferrer"
+                        class="mono-2">LINKEDIN ↗</a>
+                    <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener noreferrer"
+                        class="mono-2">GITHUB ↗</a>
+                    <a href="mailto:mangesh.m.phulari@gmail.com" class="mono-2">EMAIL ↗</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Content Shell -->
+    <main id="main-content" class="workspace-shell">
+
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="hero" class="hero-section" data-section="hero">
+            <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-radial-vignette" aria-hidden="true"></div>
+            <div class="hero-bottom-fade" aria-hidden="true"></div>
+
+            <!-- Interactive Vulnerability Tag Nodes (Desktop) -->
+            <div class="hero-threat-nodes" aria-label="Interactive vulnerability simulation tags">
+                <button type="button" class="infection-tag state-detected" data-node="sqli"
+                    style="top: 18%; right: 10%;" aria-label="Toggle SQL Injection vulnerability state">
+                    <span class="tag-top">
+                        <span class="tag-dot"></span>
+                        <span class="tag-state mono-2">DETECTED</span>
+                    </span>
+                    <span class="tag-card">
+                        <span class="tag-title mono-1">OWASP A03 // SQLi</span>
+                        <span class="tag-sub mono-2">CVSS 9.1 · Click to triage</span>
+                    </span>
+                </button>
+
+                <button type="button" class="infection-tag state-identified" data-node="idor"
+                    style="top: 48%; right: 6%;" aria-label="Toggle Access Control vulnerability state">
+                    <span class="tag-top">
+                        <span class="tag-dot"></span>
+                        <span class="tag-state mono-2">IDENTIFIED</span>
+                    </span>
+                    <span class="tag-card">
+                        <span class="tag-title mono-1">API01 // BOLA / IDOR</span>
+                        <span class="tag-sub mono-2">PoC Verified · Click to patch</span>
+                    </span>
+                </button>
+
+                <button type="button" class="infection-tag state-solved" data-node="wifi"
+                    style="bottom: 18%; right: 16%;" aria-label="Toggle 802.11 Audit node state">
+                    <span class="tag-top">
+                        <span class="tag-dot"></span>
+                        <span class="tag-state mono-2">MITIGATED</span>
+                    </span>
+                    <span class="tag-card">
+                        <span class="tag-title mono-1">802.11 // AIRCRACK-NG</span>
+                        <span class="tag-sub mono-2">Lab Hardened · Click to cycle</span>
+                    </span>
+                </button>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-eyebrow">
+                    <span class="pill-badge">
+                        <span class="status-dot"></span>
+                        <span class="mono-1">OPEN TO ENTRY-LEVEL PENTEST / VAPT ROLES</span>
+                    </span>
+                    <span class="mono-1 muted">PUNE, MAHARASHTRA · +91 7397924161</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">MANGESH</span>
+                    <span class="title-line accent-line">PHULARI<span class="cursor-block"
+                            aria-hidden="true">_</span></span>
+                </h1>
+
+                <div class="hero-bottom-grid">
+                    <div class="hero-role-block">
+                        <p class="hero-role-list">
+                            <span>Penetration Tester</span>
+                            <span class="sep">/</span>
+                            <span>VAPT Analyst</span>
+                            <span class="sep">/</span>
+                            <span>Cybersecurity Analyst</span>
+                        </p>
+                        <p class="hero-summary">
+                            <strong>eJPT</strong> &amp; <strong>CRTA</strong> certified security practitioner focused on
+                            web application &amp; network VAPT,
+                            reproducible PoC exploits, Wireshark packet analysis, and CVSS-backed remediation reporting.
+                        </p>
+                    </div>
+
+                    <div class="hero-cta-group">
+                        <a href="./assets/Resume/MangeshPhulari_Resume.pdf" download="MangeshPhulari_Resume.pdf"
+                            class="btn-cyber btn-filled">
+                            <span class="btn-icon" aria-hidden="true">↓</span>
+                            <span class="btn-label">Download Resume</span>
+                        </a>
+                        <a href="#experience" class="btn-cyber btn-ghost">
+                            <span class="btn-icon" aria-hidden="true">→</span>
+                            <span class="btn-label">Explore Dossier</span>
+                        </a>
+                        <div class="hero-social-inline">
+                            <a href="https://www.linkedin.com/in/mangesh-phulari24/" target="_blank"
+                                rel="noopener noreferrer" class="mono-1 social-chip" aria-label="LinkedIn Profile">
+                                LINKEDIN ↗
+                            </a>
+                            <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener noreferrer"
+                                class="mono-1 social-chip" aria-label="GitHub Profile">
+                                GITHUB ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 01. PROFILE & METHODOLOGY ==================== -->
+        <section id="about" class="section-block" data-section="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker mono-1">[ 01 // OPERATOR PROFILE ]</span>
+                    <h2 class="section-title">Offensive precision.<br>Actionable remediation.</h2>
+                </div>
+
+                <div class="profile-grid">
+                    <div class="profile-media-card">
+                        <div class="portrait-frame">
+                            <img src="Profile.png" alt="Mangesh Phulari portrait" loading="lazy">
+                            <div class="portrait-scanline" aria-hidden="true"></div>
+                            <div class="portrait-overlay-tag mono-2">
+                                <span class="status-dot"></span> ID: MANGESH_PHULARI // eJPT · CRTA
+                            </div>
+                        </div>
+                        <div class="profile-quick-facts">
+                            <div class="fact-row">
+                                <span class="mono-2 muted">BASE</span>
+                                <span class="mono-1">Pune, Maharashtra 411027</span>
+                            </div>
+                            <div class="fact-row">
+                                <span class="mono-2 muted">EMAIL</span>
+                                <a href="mailto:mangesh.m.phulari@gmail.com"
+                                    class="mono-1 accent-link">mangesh.m.phulari@gmail.com</a>
+                            </div>
+                            <div class="fact-row">
+                                <span class="mono-2 muted">PHONE</span>
+                                <a href="tel:+917397924161" class="mono-1">+91 7397924161</a>
+                            </div>
+                            <div class="fact-row">
+                                <span class="mono-2 muted">DEGREE</span>
+                                <span class="mono-1">B.Tech Computer Science</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-content-card">
+                        <p class="lead-copy">
+                            Cybersecurity professional with <strong>eJPT</strong> and <strong>CRTA</strong>
+                            certifications and hands-on experience in
+                            vulnerability assessment and penetration testing (VAPT) across web applications and
+                            networks.
+                        </p>
+                        <p class="body-copy">
+                            I test systematically against the <strong>OWASP Top 10</strong> and <strong>OWASP API
+                                Security Top 10</strong>, build
+                            reproducible proof-of-concept exploits in isolated lab environments, analyze packet captures
+                            with
+                            <strong>Wireshark</strong>, and deliver clear reports backed by <strong>CVSS
+                                ratings</strong> and practical remediation guidance.
+                        </p>
+
+                        <div class="metrics-strip">
+                            <div class="metric-tile">
+                                <span class="metric-value">eJPT + CRTA</span>
+                                <span class="metric-label mono-2">CORE OFFENSIVE CERTS</span>
+                            </div>
+                            <div class="metric-tile">
+                                <span class="metric-value">50+</span>
+                                <span class="metric-label mono-2">PORTSWIGGER LAB MODULES</span>
+                            </div>
+                            <div class="metric-tile">
+                                <span class="metric-value">Top 15%</span>
+                                <span class="metric-label mono-2">TRYHACKME (29 ROOMS · 5 BADGES)</span>
+                            </div>
+                            <div class="metric-tile">
+                                <span class="metric-value">72K+</span>
+                                <span class="metric-label mono-2">MALWARE HASH SIGNATURES</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-Phase Methodology Step Cards -->
+                <div class="methodology-grid">
+                    <article class="step-card">
+                        <div class="step-card-head">
+                            <span class="step-index mono-1">01 // SEE</span>
+                            <span class="step-badge mono-2">RECONNAISSANCE</span>
+                        </div>
+                        <h3>Attack Surface &amp; Asset Mapping</h3>
+                        <p>
+                            Enumerate subdomains, endpoints, services, and network topology using Nmap, Shodan,
+                            Gobuster,
+                            and Burp Suite to focus manual testing where risk is highest.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-card-head">
+                            <span class="step-index mono-1">02 // TEST</span>
+                            <span class="step-badge mono-2">EXPLOITATION</span>
+                        </div>
+                        <h3>Manual Verification &amp; PoC Builds</h3>
+                        <p>
+                            Combine automated scanning with deep manual exploitation for SQLi, XSS, Broken Access
+                            Control,
+                            privilege escalation, and Active Directory paths mapped to MITRE ATT&amp;CK.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-card-head">
+                            <span class="step-index mono-1">03 // ACT</span>
+                            <span class="step-badge mono-2">REMEDIATION</span>
+                        </div>
+                        <h3>CVSS Scoring &amp; Resolution Tracking</h3>
+                        <p>
+                            Deliver reproducible step-by-step PoCs, accurate CVSS severity ratings, and developer-ready
+                            remediation steps, then re-test fixes through to closure.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 02. WORK EXPERIENCE ==================== -->
+        <section id="experience" class="section-block" data-section="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker mono-1">[ 02 // FIELD OPERATIONS ]</span>
+                    <h2 class="section-title">Work Experience</h2>
+                    <p class="section-subtitle">Hands-on penetration testing, L1 security analysis, and attack-surface
+                        verification across enterprise and lab environments.</p>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Role 1 -->
+                    <article class="exp-card is-current">
+                        <div class="exp-meta-col">
+                            <span class="exp-status mono-2"><span class="status-dot"></span> ACTIVE ROLE</span>
+                            <span class="exp-date mono-1">Oct 2026 – Present</span>
+                            <span class="exp-loc mono-2 muted">Remote</span>
+                        </div>
+                        <div class="exp-body-col">
+                            <div class="exp-title-row">
+                                <div>
+                                    <h3>Cyber Security Intern</h3>
+                                    <p class="exp-company">Jayvik Labs</p>
+                                </div>
+                                <span class="exp-tag mono-2">MITRE ATT&amp;CK</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Practice reconnaissance, exploitation, and post-exploitation on web application and
+                                    network targets, mapped to MITRE ATT&amp;CK techniques.</li>
+                                <li>Use Python for security testing and Wireshark for traffic analysis through labs, CTF
+                                    challenges, and project work.</li>
+                            </ul>
+                            <div class="exp-chips">
+                                <span class="chip">Reconnaissance</span>
+                                <span class="chip">Post-Exploitation</span>
+                                <span class="chip">Python</span>
+                                <span class="chip">Wireshark</span>
+                                <span class="chip">CTFs</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="exp-card">
+                        <div class="exp-meta-col">
+                            <span class="exp-status mono-2 muted">COMPLETED</span>
+                            <span class="exp-date mono-1">Jul 2026 – Aug 2026</span>
+                            <span class="exp-loc mono-2 muted">Navi Mumbai, MH</span>
+                        </div>
+                        <div class="exp-body-col">
+                            <div class="exp-title-row">
+                                <div>
+                                    <h3>Cyber Analyst L1</h3>
+                                    <p class="exp-company">Aforeserve.com Ltd.</p>
+                                </div>
+                                <span class="exp-tag mono-2">OWASP TOP 10</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Tested enterprise web applications and network segments against the OWASP Top 10,
+                                    combining automated scans with manual testing.</li>
+                                <li>Reproduced and documented vulnerabilities and tracked them to resolution, with
+                                    remediation steps in each report.</li>
+                                <li>Followed threat intelligence and updated internal test cases to match new attack
+                                    techniques.</li>
+                            </ul>
+                            <div class="exp-chips">
+                                <span class="chip">Enterprise VAPT</span>
+                                <span class="chip">Manual Testing</span>
+                                <span class="chip">Vulnerability Tracking</span>
+                                <span class="chip">Threat Intel</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 3 -->
+                    <article class="exp-card">
+                        <div class="exp-meta-col">
+                            <span class="exp-status mono-2 muted">COMPLETED</span>
+                            <span class="exp-date mono-1">Feb 2026 – May 2026</span>
+                            <span class="exp-loc mono-2 muted">Pune, MH</span>
+                        </div>
+                        <div class="exp-body-col">
+                            <div class="exp-title-row">
+                                <div>
+                                    <h3>Cybersecurity Analyst Intern</h3>
+                                    <p class="exp-company">Arica Tech Security LLP</p>
+                                </div>
+                                <span class="exp-tag mono-2">POC &amp; SOC</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Mapped assets and attack surface across a fast-changing web environment to show
+                                    where testing mattered most.</li>
+                                <li>Built reproducible PoC exploits in isolated labs using Metasploit and custom Ansible
+                                    playbooks for repeatable verification.</li>
+                                <li>Analyzed network traffic and system events with Wireshark alongside an AI-integrated
+                                    SOC platform and produced security posture reports.</li>
+                            </ul>
+                            <div class="exp-chips">
+                                <span class="chip">Attack Surface Mapping</span>
+                                <span class="chip">Metasploit</span>
+                                <span class="chip">Ansible Playbooks</span>
+                                <span class="chip">AI-SOC</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 03. PROJECTS & LABS ==================== -->
+        <section id="projects" class="section-block" data-section="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker mono-1">[ 03 // BUILDS &amp; LABS ]</span>
+                    <h2 class="section-title">Featured Security Projects</h2>
+                    <p class="section-subtitle">Dedicated offensive testing infrastructure, custom malware signature
+                        detection, and foundational engineering builds.</p>
+                </div>
+
+                <div class="projects-featured-grid">
+                    <!-- Flagship Project 1 -->
+                    <article class="project-card flagship">
+                        <div class="project-top-bar">
+                            <span class="mono-2 project-id">PRJ-01 // OFFENSIVE LAB</span>
+                            <span class="project-status solved mono-2">ACTIVE ENVIRONMENT</span>
+                        </div>
+                        <h3>Personal Virtualized Penetration Testing Lab</h3>
+                        <p class="project-stack mono-1">Kali Linux · Windows · Metasploitable · Aircrack-ng · Burp Suite
+                            · Postman</p>
+                        <ul class="project-points">
+                            <li>Built a multi-OS lab to practice full-lifecycle testing with Nmap, Burp Suite,
+                                Wireshark, and Shodan, plus WiFi (802.11) security testing with Aircrack-ng.</li>
+                            <li>Exploited OWASP BWA and PortSwigger Web Security Academy labs (50+ modules: Path
+                                Traversal, Access Control, XSS; SQLi in progress).</li>
+                            <li>Completed 29 TryHackMe rooms and CTFs (Top 15% globally, 5 badges); tested APIs with
+                                Postman and Burp Suite against the OWASP API Security Top 10.</li>
+                        </ul>
+                        <div class="project-telemetry-strip">
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">PORTSWIGGER</span>
+                                <span class="mono-1 accent">50+ Modules</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">TRYHACKME</span>
+                                <span class="mono-1 accent">29 Rooms · Top 15%</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">WIRELESS</span>
+                                <span class="mono-1 accent">802.11 Audit</span>
+                            </div>
+                        </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-inline-inspect mono-1" data-inspect="pentest-lab">
+                                Inspect Lab Topology in Console →
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Flagship Project 2 -->
+                    <article class="project-card flagship">
+                        <div class="project-top-bar">
+                            <span class="mono-2 project-id">PRJ-02 // ENDPOINT DEFENSE</span>
+                            <span class="project-status detected mono-2">HASH ENGINE</span>
+                        </div>
+                        <h3>Signature-Based Antivirus &amp; Malware Detection System</h3>
+                        <p class="project-stack mono-1">C# · .NET Framework · MD5 / SHA1 / SHA256</p>
+                        <ul class="project-points">
+                            <li>Built a desktop application with real-time virus scanning, file protection, and an
+                                intuitive GUI for end-user workflows.</li>
+                            <li>Implemented signature-based cryptographic hash scanning checking files against 72,000+
+                                known malware hashes.</li>
+                            <li>Supports detection of file signatures including prepended and appended infection
+                                patterns.</li>
+                        </ul>
+                        <div class="project-telemetry-strip">
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">SIGNATURES</span>
+                                <span class="mono-1 accent">72,000+ Hashes</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">MODE</span>
+                                <span class="mono-1 accent">Real-Time Scan</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mono-2 muted">RUNTIME</span>
+                                <span class="mono-1 accent">C# / .NET</span>
+                            </div>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/MangeshPhulari/Antivirus-Software" target="_blank"
+                                rel="noopener noreferrer" class="btn-inline-link mono-1">
+                                View Source on GitHub ↗
+                            </a>
+                            <button type="button" class="btn-inline-inspect mono-1" data-inspect="antivirus">
+                                Load Scan Log →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Secondary Earlier Projects Shelf -->
+                <div class="archive-shelf">
+                    <div class="archive-head">
+                        <span class="mono-2 muted">// ADDITIONAL ENGINEERING &amp; ACADEMIC BUILDS</span>
+                    </div>
+                    <div class="archive-grid">
+                        <article class="archive-card">
+                            <div class="archive-card-top">
+                                <span class="mono-2 accent">CRYPTO / WEB</span>
+                                <span class="mono-2 muted">2022</span>
+                            </div>
+                            <h4>Encrypted Chat Application</h4>
+                            <p>Web-based individual and group messaging built with HTML, CSS, JavaScript, and PHP with
+                                end-to-end encryption for data privacy.</p>
+                        </article>
+
+                        <article class="archive-card">
+                            <div class="archive-card-top">
+                                <span class="mono-2 accent">IOT / EMBEDDED</span>
+                                <span class="mono-2 muted">95% ACCURACY</span>
+                            </div>
+                            <h4>Rain Detection System</h4>
+                            <p>Arduino + SIM800L cellular module system automating SMS alerts, GPS tracking, and voice
+                                call management; awarded 10/10 best IoT project.</p>
+                        </article>
+
+                        <article class="archive-card">
+                            <div class="archive-card-top">
+                                <span class="mono-2 accent">RESEARCH / ML</span>
+                                <a href="https://github.com/MangeshPhulari/Lung-Segmentation" target="_blank"
+                                    rel="noopener noreferrer" class="mono-2 accent-link">GITHUB ↗</a>
+                            </div>
+                            <h4>Lung Segmentation</h4>
+                            <p>Academic research implementation focused on accurate prediction and identification of
+                                lung segments from medical imagery.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 04. TECHNICAL ARSENAL ==================== -->
+        <section id="skills" class="section-block" data-section="skills">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="section-kicker mono-1">[ 04 // TECHNICAL ARSENAL ]</span>
+                        <h2 class="section-title">Tools, Vectors &amp; Reporting</h2>
+                    </div>
+
+                    <div class="skill-filters" role="tablist" aria-label="Filter technical skills">
+                        <button type="button" class="filter-btn active mono-2" data-filter="all" role="tab"
+                            aria-selected="true">ALL</button>
+                        <button type="button" class="filter-btn mono-2" data-filter="testing" role="tab"
+                            aria-selected="false">SECURITY TESTING</button>
+                        <button type="button" class="filter-btn mono-2" data-filter="tools" role="tab"
+                            aria-selected="false">TOOLS</button>
+                        <button type="button" class="filter-btn mono-2" data-filter="scripting" role="tab"
+                            aria-selected="false">SCRIPTING</button>
+                        <button type="button" class="filter-btn mono-2" data-filter="reporting" role="tab"
+                            aria-selected="false">REPORTING</button>
+                    </div>
+                </div>
+
+                <div class="arsenal-grid" id="arsenal-grid">
+                    <div class="arsenal-card" data-category="testing">
+                        <div class="arsenal-card-head">
+                            <span class="mono-2 accent">01 // OFFENSIVE VECTORS</span>
+                            <span class="mono-2 muted">8 DOMAINS</span>
+                        </div>
+                        <h3>Security Testing</h3>
+                        <div class="tag-cloud">
+                            <span class="skill-tag">VAPT</span>
+                            <span class="skill-tag">Web App Testing (OWASP Top 10)</span>
+                            <span class="skill-tag">OWASP API Top 10</span>
+                            <span class="skill-tag">SQL Injection</span>
+                            <span class="skill-tag">XSS</span>
+                            <span class="skill-tag">Access Control</span>
+                            <span class="skill-tag">Privilege Escalation</span>
+                            <span class="skill-tag">Active Directory Attacks</span>
+                            <span class="skill-tag">MITRE ATT&amp;CK</span>
+                        </div>
+                    </div>
+
+                    <div class="arsenal-card" data-category="tools">
+                        <div class="arsenal-card-head">
+                            <span class="mono-2 accent">02 // INSTRUMENTATION</span>
+                            <span class="mono-2 muted">11 UTILITIES</span>
+                        </div>
+                        <h3>Offensive &amp; Analysis Tools</h3>
+                        <div class="tag-cloud">
+                            <span class="skill-tag">Kali Linux</span>
+                            <span class="skill-tag">Nmap</span>
+                            <span class="skill-tag">Burp Suite</span>
+                            <span class="skill-tag">Metasploit</span>
+                            <span class="skill-tag">Wireshark</span>
+                            <span class="skill-tag">Hydra</span>
+                            <span class="skill-tag">Gobuster</span>
+                            <span class="skill-tag">hashcat</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Aircrack-ng</span>
+                            <span class="skill-tag">Shodan</span>
+                        </div>
+                    </div>
+
+                    <div class="arsenal-card" data-category="scripting">
+                        <div class="arsenal-card-head">
+                            <span class="mono-2 accent">03 // AUTOMATION</span>
+                            <span class="mono-2 muted">CODE &amp; SHELL</span>
+                        </div>
+                        <h3>Scripting &amp; Engineering</h3>
+                        <div class="tag-cloud">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Ansible Playbooks</span>
+                            <span class="skill-tag">C# / .NET Framework</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">HTML / CSS / JS</span>
+                        </div>
+                    </div>
+
+                    <div class="arsenal-card" data-category="reporting">
+                        <div class="arsenal-card-head">
+                            <span class="mono-2 accent">04 // DELIVERABLES</span>
+                            <span class="mono-2 muted">ADVISORY</span>
+                        </div>
+                        <h3>Reporting &amp; Governance</h3>
+                        <div class="tag-cloud">
+                            <span class="skill-tag">CVSS Ratings</span>
+                            <span class="skill-tag">Proof-of-Concept Development</span>
+                            <span class="skill-tag">Remediation Guidance</span>
+                            <span class="skill-tag">Vulnerability Tracking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 05. CERTIFICATIONS & EDUCATION ==================== -->
+        <section id="credentials" class="section-block" data-section="credentials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker mono-1">[ 05 // VERIFIED CREDENTIALS ]</span>
+                    <h2 class="section-title">Certifications &amp; Education</h2>
+                </div>
+
+                <div class="credentials-layout">
+                    <div class="certs-column">
+                        <div class="sub-panel-label mono-2 muted">// CERTIFICATIONS &amp; SIMULATIONS</div>
+                        <div class="certs-grid">
+                            <article class="cert-card highlight">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">eJPT</span>
+                                    <span class="cert-date mono-2">NOV 2026</span>
+                                </div>
+                                <h3>eLearnSecurity Junior Penetration Tester</h3>
+                                <p class="muted">INE Security</p>
+                            </article>
+
+                            <article class="cert-card highlight">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">CRTA</span>
+                                    <span class="cert-date mono-2">RED TEAM</span>
+                                </div>
+                                <h3>Certified Red Team Analyst</h3>
+                                <p class="muted">CyberWarFare Labs</p>
+                            </article>
+
+                            <article class="cert-card">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">OSINT</span>
+                                    <span class="cert-date mono-2">INVESTIGATOR</span>
+                                </div>
+                                <h3>OSINT Fundamentals — Certified OSINT Investigator</h3>
+                                <p class="muted">CyberExam</p>
+                            </article>
+
+                            <article class="cert-card">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">CSF</span>
+                                    <span class="cert-date mono-2">PRACTITIONER</span>
+                                </div>
+                                <h3>Cybersecurity Fundamentals — Certified Practitioner</h3>
+                                <p class="muted">CyberExam</p>
+                            </article>
+
+                            <article class="cert-card">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">ETHICAL HACKING</span>
+                                    <span class="cert-date mono-2">TRAINING</span>
+                                </div>
+                                <h3>Ethical Hacking Training</h3>
+                                <p class="muted">Tutedude</p>
+                            </article>
+
+                            <article class="cert-card">
+                                <div class="cert-top">
+                                    <span class="cert-code mono-2">AUDIT / SIM</span>
+                                    <span class="cert-date mono-2">FORAGE</span>
+                                </div>
+                                <h3>INE Auditing Fundamentals &amp; Australia Cyber Job Simulation</h3>
+                                <p class="muted">INE · Deloitte (Forage)</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="edu-column">
+                        <div class="sub-panel-label mono-2 muted">// EDUCATION &amp; TRAINING</div>
+                        <div class="edu-stack">
+                            <article class="edu-card">
+                                <span class="mono-2 accent">BACHELOR OF TECHNOLOGY</span>
+                                <h3>Computer Science &amp; Engineering</h3>
+                                <p class="edu-org">MGM's College of Engineering, Nanded</p>
+                                <p class="edu-note mono-2 muted">UNDERGRADUATE DEGREE</p>
+                            </article>
+
+                            <article class="edu-card">
+                                <span class="mono-2 accent">SPECIALIZED CYBERSECURITY PROGRAM</span>
+                                <h3>Tata STRIVE – Cybershikshaa</h3>
+                                <p class="edu-org">Navi Mumbai, Maharashtra</p>
+                                <p class="edu-note mono-2 muted">INTENSIVE CYBERSECURITY TRAINING</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06. CONTACT ==================== -->
+        <section id="contact" class="section-block contact-section" data-section="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker mono-1">[ 06 // SECURE DISPATCH ]</span>
+                    <h2 class="section-title">Initiate Contact</h2>
+                    <p class="section-subtitle">Available for entry-level Penetration Testing, VAPT Analyst, and
+                        L1/Junior Security Analyst opportunities.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-channel">
+                            <span class="mono-2 muted">EMAIL</span>
+                            <div class="channel-value-row">
+                                <a href="mailto:mangesh.m.phulari@gmail.com"
+                                    class="channel-value">mangesh.m.phulari@gmail.com</a>
+                                <button type="button" class="copy-btn mono-2"
+                                    data-copy="mangesh.m.phulari@gmail.com">COPY</button>
+                            </div>
+                        </div>
+
+                        <div class="contact-channel">
+                            <span class="mono-2 muted">PHONE</span>
+                            <div class="channel-value-row">
+                                <a href="tel:+917397924161" class="channel-value">+91 7397924161</a>
+                                <button type="button" class="copy-btn mono-2" data-copy="+91 7397924161">COPY</button>
+                            </div>
+                        </div>
+
+                        <div class="contact-channel">
+                            <span class="mono-2 muted">LOCATION</span>
+                            <span class="channel-value">Pune, Maharashtra 411027, India</span>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://www.linkedin.com/in/mangesh-phulari24/" target="_blank"
+                                rel="noopener noreferrer" class="social-pill mono-1">
+                                LinkedIn ↗
+                            </a>
+                            <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener noreferrer"
+                                class="social-pill mono-1">
+                                GitHub ↗
+                            </a>
+                            <a href="https://www.instagram.com/mangesh.phulari.24/" target="_blank"
+                                rel="noopener noreferrer" class="social-pill mono-1">
+                                Instagram ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="contact-form-card" action="https://formspree.io/f/xbljrbrq"
+                        method="POST" novalidate>
+                        <div class="form-row-2">
+                            <div class="field-group">
+                                <label for="name" class="mono-2">YOUR NAME</label>
+                                <input type="text" id="name" name="name" placeholder="Recruiter / Security Lead"
+                                    required>
+                            </div>
+                            <div class="field-group">
+                                <label for="email" class="mono-2">YOUR EMAIL</label>
+                                <input type="email" id="email" name="email" placeholder="name@company.com" required>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="subject" class="mono-2">SUBJECT</label>
+                            <input type="text" id="subject" name="subject"
+                                placeholder="VAPT Role / Security Assessment Inquiry" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="message" class="mono-2">MESSAGE</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Share role details, team context, or project scope..." required></textarea>
+                        </div>
+
+                        <div class="form-footer">
+                            <div class="form-status mono-2" id="form-status" role="status" aria-live="polite"></div>
+                            <button type="submit" class="btn-cyber btn-filled" id="submit-btn">
+                                <span class="btn-icon" aria-hidden="true">→</span>
+                                <span class="btn-label">Send Message</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div class="footer-left">
+                    <span class="mono-1 accent">MANGESH PHULARI</span>
+                    <span class="mono-2 muted">Penetration Tester · VAPT Analyst · Pune, India</span>
+                </div>
+                <div class="footer-right">
+                    <span class="mono-2 muted">© <span id="current-year">2026</span> Mangesh Phulari</span>
+                    <a href="#hero" class="mono-2 accent-link">BACK TO TOP ↑</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Floating Bottom Pill Dock Navigation (Desktop) -->
+    <nav class="floating-dock" aria-label="Floating quick navigation">
+        <div class="dock-inner">
+            <a href="#hero" class="dock-logo" aria-label="Mangesh Phulari Home">
+                <span class="mono-1">MP</span>
+            </a>
+            <ul class="dock-links">
+                <li><a href="#about" class="dock-link" data-section="about">Profile</a></li>
+                <li><a href="#experience" class="dock-link" data-section="experience">Experience</a></li>
+                <li><a href="#projects" class="dock-link" data-section="projects">Projects</a></li>
+                <li><a href="#skills" class="dock-link" data-section="skills">Arsenal</a></li>
+                <li><a href="#credentials" class="dock-link" data-section="credentials">Certs</a></li>
+            </ul>
+            <div class="dock-ctas">
+                <a href="./assets/Resume/MangeshPhulari_Resume.pdf" download="MangeshPhulari_Resume.pdf"
+                    class="dock-cta-secondary mono-2">
+                    CV.PDF
+                </a>
+                <a href="#contact" class="dock-cta-primary mono-2">
+                    Contact ↗
+                </a>
+            </div>
         </div>
     </nav>
-
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="hero-content">
-            <p class="hero-greeting">
-                <span class="greeting-line"></span>Hello, I'm
-            </p>
-            <h1 class="hero-name">Mangesh Phulari</h1>
-            <div class="hero-title-wrapper">
-                <span class="hero-title-prefix">I'm a </span>
-                <span class="typing-text" id="typing-text"></span>
-                <span class="typing-cursor">|</span>
-            </div>
-            <p class="hero-description">
-                Currently interning at Arica Tech Security LLP · Cybersecurity Practitioner focused on VAPT · Full-Stack
-                Developer · eJPT Pursuing
-            </p>
-            <div class="hero-cta">
-                <a href="#contact" class="btn btn-primary">
-                    <i class="fas fa-envelope"></i> Get In Touch
-                </a>
-                <a href="#projects" class="btn btn-outline">
-                    <i class="fas fa-code"></i> View Projects
-                </a>
-            </div>
-            <div class="hero-socials">
-                <a href="https://www.linkedin.com/in/mangeshphulari24" target="_blank" rel="noopener"
-                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener" aria-label="GitHub"><i
-                        class="fab fa-github"></i></a>
-                <a href="mailto:mangesh.m.phulari@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                <a href="tel:+917397924161" aria-label="Phone"><i class="fas fa-phone"></i></a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="mouse-wheel"></div>
-            </div>
-            <span>Scroll Down</span>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">01.</span> About Me
-            </h2>
-            <div class="about-grid reveal">
-                <div class="about-text">
-                    <p>
-                        Entry-level <strong>Cybersecurity Practitioner</strong> focused on <strong>Vulnerability
-                            Assessment and Penetration Testing (VAPT)</strong> with hands-on lab experience in network
-                        scanning, web application testing, and exploitation techniques.
-                    </p>
-                    <p>
-                        Built and operated a personal virtualized security lab using <strong>Kali Linux, Metasploitable,
-                            and Windows</strong> environments to simulate real-world attack scenarios including
-                        reconnaissance, enumeration, injection attacks, and credential analysis.
-                    </p>
-                    <p>
-                        Currently preparing for <strong>eJPT certification</strong> with strong foundations in TCP/IP
-                        networking, Linux systems, and web security testing methodologies. Also an experienced
-                        <strong>Full-Stack Developer</strong> skilled in Django, Flask, and JavaScript.
-                    </p>
-                    <div class="about-info-grid">
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Pune, Maharashtra, India</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>mangesh.m.phulari@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-phone"></i>
-                            <span>+91 7397924161</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <span>B.E. in Computer Science</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-terminal">
-                    <div class="terminal-window">
-                        <div class="terminal-header">
-                            <div class="terminal-dots">
-                                <span class="dot red"></span>
-                                <span class="dot yellow"></span>
-                                <span class="dot green"></span>
-                            </div>
-                            <span class="terminal-title">mangesh@kali:~</span>
-                        </div>
-                        <div class="terminal-body">
-                            <p><span class="terminal-prompt">$</span> <span class="terminal-cmd">whoami</span></p>
-                            <p class="terminal-output">mangesh_phulari</p>
-                            <p><span class="terminal-prompt">$</span> <span class="terminal-cmd">cat /etc/profile</span>
-                            </p>
-                            <p class="terminal-output">Role: Cybersecurity Intern @ Arica Tech Security LLP</p>
-                            <p class="terminal-output">Focus: VAPT | Web Security | Django/Flask</p>
-                            <p class="terminal-output">Cert: eJPT (In Preparation)</p>
-                            <p><span class="terminal-prompt">$</span> <span class="terminal-cmd">nmap -sV
-                                    localhost</span></p>
-                            <p class="terminal-output">PORT &nbsp;&nbsp;&nbsp;STATE &nbsp;SERVICE</p>
-                            <p class="terminal-output">22/tcp &nbsp;open &nbsp;&nbsp;ssh</p>
-                            <p class="terminal-output">80/tcp &nbsp;open &nbsp;&nbsp;http</p>
-                            <p class="terminal-output">443/tcp open &nbsp;&nbsp;https</p>
-                            <p><span class="terminal-prompt">$</span> <span class="typing-cursor-terminal">_</span></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">02.</span> Skills & Arsenal
-            </h2>
-            <div class="skills-grid">
-                <!-- Security Testing -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fas fa-shield-halved"></i>
-                    </div>
-                    <h3>Security Testing</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Network Recon</span>
-                        <span class="skill-tag">Vuln Scanning</span>
-                        <span class="skill-tag">Web App Testing</span>
-                        <span class="skill-tag">Exploitation</span>
-                        <span class="skill-tag">MITM Simulation</span>
-                        <span class="skill-tag">Post-Exploitation</span>
-                    </div>
-                </div>
-                <!-- Security Tools -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fas fa-terminal"></i>
-                    </div>
-                    <h3>Security Tools</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag highlight">Nmap</span>
-                        <span class="skill-tag highlight">Burp Suite</span>
-                        <span class="skill-tag highlight">Metasploit</span>
-                        <span class="skill-tag highlight">Wireshark</span>
-                        <span class="skill-tag highlight">Hydra</span>
-                        <span class="skill-tag highlight">Gobuster</span>
-                        <span class="skill-tag highlight">Aircrack-ng</span>
-                    </div>
-                </div>
-                <!-- Programming -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Programming</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Bash</span>
-                        <span class="skill-tag">C#</span>
-                    </div>
-                </div>
-                <!-- Web Development -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h3>Web Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">Flask</span>
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                        <span class="skill-tag">Bootstrap</span>
-                    </div>
-                </div>
-                <!-- Networking -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
-                    <h3>Networking</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">TCP/IP</span>
-                        <span class="skill-tag">DNS</span>
-                        <span class="skill-tag">DHCP</span>
-                        <span class="skill-tag">Packet Analysis</span>
-                        <span class="skill-tag">OSI Model</span>
-                    </div>
-                </div>
-                <!-- OS & Platforms -->
-                <div class="skill-card reveal">
-                    <div class="skill-card-icon">
-                        <i class="fab fa-linux"></i>
-                    </div>
-                    <h3>OS & Platforms</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Kali Linux</span>
-                        <span class="skill-tag">Windows</span>
-                        <span class="skill-tag">Metasploitable</span>
-                        <span class="skill-tag">OWASP BWA</span>
-                        <span class="skill-tag">TryHackMe</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Hands-On Security Lab Section -->
-    <section id="security-lab" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">03.</span> Security Lab Experience
-            </h2>
-            <p class="section-subtitle reveal">Hands-on experience from my personal virtualized penetration testing lab
-            </p>
-            <div class="lab-timeline">
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-server"></i></div>
-                    <div class="lab-content">
-                        <h4>Lab Environment Setup</h4>
-                        <p>Built a virtualized penetration testing lab using Kali Linux, Metasploitable2, OWASP Broken
-                            Web App, and Windows to simulate real-world attack scenarios.</p>
-                    </div>
-                </div>
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-search"></i></div>
-                    <div class="lab-content">
-                        <h4>Reconnaissance & Enumeration</h4>
-                        <p>Performed reconnaissance using WHOIS, DNS analysis, Shodan, and Nmap/NSE to identify exposed
-                            services and map attack surfaces.</p>
-                    </div>
-                </div>
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-diagram-project"></i></div>
-                    <div class="lab-content">
-                        <h4>Network Traffic Analysis</h4>
-                        <p>Analyzed network traffic with Wireshark and conducted MITM/ARP-poisoning simulations to
-                            understand protocol and attack behavior.</p>
-                    </div>
-                </div>
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-bug"></i></div>
-                    <div class="lab-content">
-                        <h4>Web Application Testing</h4>
-                        <p>Tested web applications using Burp Suite, identifying SQL Injection and XSS vulnerabilities
-                            through PortSwigger labs and OWASP Broken Web App.</p>
-                    </div>
-                </div>
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-skull-crossbones"></i></div>
-                    <div class="lab-content">
-                        <h4>Exploitation & Post-Exploitation</h4>
-                        <p>Executed exploitation exercises with Metasploit, including Meterpreter access on vulnerable
-                            systems. Practiced password attacks using Hydra and aircrack-ng.</p>
-                    </div>
-                </div>
-                <div class="lab-item reveal">
-                    <div class="lab-icon"><i class="fas fa-flag"></i></div>
-                    <div class="lab-content">
-                        <h4>CTF Challenges</h4>
-                        <p>Solved Capture-The-Flag challenges on TryHackMe to practice real-world attack workflows and
-                            sharpen offensive security skills.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">04.</span> Experience
-            </h2>
-            <div class="experience-timeline">
-                <div class="exp-card reveal">
-                    <div class="exp-header">
-                        <div class="exp-company-info">
-                            <h3>Cybersecurity Intern</h3>
-                            <p class="exp-company">Arica Tech Security LLP</p>
-                        </div>
-                        <span class="exp-date">Present</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Contributing to cybersecurity operations including vulnerability assessment and penetration
-                            testing (VAPT) engagements.</li>
-                        <li>Assisting in security audits, threat analysis, and implementing security best practices for
-                            client infrastructure.</li>
-                        <li>Gaining hands-on experience with real-world security tools and methodologies in a
-                            professional environment.</li>
-                    </ul>
-                    <div class="exp-tech">
-                        <span>VAPT</span><span>Security Audits</span><span>Threat
-                            Analysis</span><span>Cybersecurity</span>
-                    </div>
-                </div>
-
-                <div class="exp-card reveal">
-                    <div class="exp-header">
-                        <div class="exp-company-info">
-                            <h3>Web Developer</h3>
-                            <p class="exp-company">NullClass</p>
-                        </div>
-                        <span class="exp-date">Aug 2025 — Nov 2025</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Contributed to dynamic, real-time web development projects using Django framework for both
-                            backend logic and database management.</li>
-                        <li>Developed and maintained features for robust web applications, ensuring timely project
-                            submissions and adherence to development goals.</li>
-                        <li>Maintained strict confidentiality of proprietary source code while upholding high standards
-                            of work integrity and originality.</li>
-                        <li>Authored daily progress reports for performance evaluation and engaged in continuous
-                            feedback loops for team growth.</li>
-                    </ul>
-                    <div class="exp-tech">
-                        <span>Django</span><span>Python</span><span>Database Management</span><span>Real-time
-                            Apps</span>
-                    </div>
-                </div>
-
-                <div class="exp-card reveal">
-                    <div class="exp-header">
-                        <div class="exp-company-info">
-                            <h3>Web Development Intern</h3>
-                            <p class="exp-company">CodeCraft Infotech</p>
-                        </div>
-                        <span class="exp-date">Jan 2025 — Feb 2025</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Collaborated with the team to build responsive and user-friendly websites, ensuring
-                            compatibility across multiple platforms.</li>
-                        <li>Enhanced skills in front-end and back-end development using HTML, CSS, JavaScript, React,
-                            and Node.js.</li>
-                        <li>Worked on improving website performance and implementing modern design principles to elevate
-                            user experience.</li>
-                        <li>Gained practical insights into debugging, code optimization, and collaborating with
-                            cross-functional teams.</li>
-                    </ul>
-                    <div class="exp-tech">
-                        <span>HTML/CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span>
-                    </div>
-                </div>
-
-                <div class="exp-card reveal">
-                    <div class="exp-header">
-                        <div class="exp-company-info">
-                            <h3>Cybersecurity Trainee</h3>
-                            <p class="exp-company">Tata Strive — Cybersecurity Program</p>
-                        </div>
-                        <span class="exp-date">Ongoing</span>
-                    </div>
-                    <ul class="exp-list">
-                        <li>Practical training in networking security, ethical hacking methodology, and vulnerability
-                            assessment.</li>
-                        <li>Developed hands-on skills through guided lab simulations and attack-defense exercises.</li>
-                    </ul>
-                    <div class="exp-tech">
-                        <span>Ethical Hacking</span><span>Network Security</span><span>VAPT</span><span>Lab
-                            Simulations</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">05.</span> Projects
-            </h2>
-            <div class="projects-grid">
-                <div class="project-card reveal">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-virus-slash"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener"
-                                aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">Signature-Based Malware Detection System</h3>
-                    <p class="project-description">
-                        Developed a signature-based detection tool analyzing 72,000+ file hashes to identify malicious
-                        samples. Simulated malware detection workflows used in endpoint security solutions. Gained
-                        understanding of hashing, file integrity verification, and evasion behavior.
-                    </p>
-                    <div class="project-tech">
-                        <span>C#</span><span>.NET Framework</span><span>MD5</span><span>SHA1</span><span>SHA256</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-lock"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener"
-                                aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">Text Encryption & Decryption</h3>
-                    <p class="project-description">
-                        Built encryption application with Base64 encoding and secret key authentication for secure data
-                        protection. Designed intuitive GUI with real-time encryption/decryption functionality.
-                        Implemented input validation and error handling for data integrity.
-                    </p>
-                    <div class="project-tech">
-                        <span>Python</span><span>Tkinter</span><span>Base64</span><span>Cryptography</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-globe"></i></div>
-                        <div class="project-links">
-                            <a href="https://mangeshphulari.github.io/" target="_blank" rel="noopener"
-                                aria-label="Live"><i class="fas fa-external-link-alt"></i></a>
-                            <a href="https://github.com/MangeshPhulari/MangeshPhulari.github.io" target="_blank"
-                                rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">Personal Portfolio Website</h3>
-                    <p class="project-description">
-                        This portfolio website — designed with a cybersecurity-themed dark aesthetic, featuring particle
-                        animations, terminal-style elements, and a responsive modern layout built with vanilla HTML,
-                        CSS, and JavaScript.
-                    </p>
-                    <div class="project-tech">
-                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Canvas API</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">06.</span> Certifications & Education
-            </h2>
-            <div class="certs-education-grid">
-                <div class="certs-column">
-                    <h3 class="subsection-title reveal"><i class="fas fa-certificate"></i> Certifications</h3>
-                    <div class="cert-cards">
-                        <div class="cert-card reveal">
-                            <div class="cert-badge preparing"><i class="fas fa-crosshairs"></i></div>
-                            <div class="cert-info">
-                                <h4>eLearnSecurity Junior Penetration Tester (eJPT)</h4>
-                                <p>INE Security — In Preparation</p>
-                            </div>
-                        </div>
-                        <div class="cert-card reveal">
-                            <div class="cert-badge"><i class="fas fa-user-secret"></i></div>
-                            <div class="cert-info">
-                                <h4>Certified Ethical Hacker</h4>
-                                <p>Tutedude</p>
-                            </div>
-                        </div>
-                        <div class="cert-card reveal">
-                            <div class="cert-badge"><i class="fas fa-chart-line"></i></div>
-                            <div class="cert-info">
-                                <h4>Australia Cyber Job Simulation</h4>
-                                <p>Deloitte on Forage</p>
-                            </div>
-                        </div>
-                        <div class="cert-card reveal">
-                            <div class="cert-badge"><i class="fab fa-python"></i></div>
-                            <div class="cert-info">
-                                <h4>Certified Python Developer</h4>
-                                <p>Tutedude</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="edu-column">
-                    <h3 class="subsection-title reveal"><i class="fas fa-graduation-cap"></i> Education</h3>
-                    <div class="edu-cards">
-                        <div class="edu-card reveal">
-                            <div class="edu-year">2020 — 2024</div>
-                            <h4>Bachelor of Engineering</h4>
-                            <p class="edu-school">MGM's College of Engineering & Technology, Nanded</p>
-                            <p class="edu-detail">Major in Computer Science — 7.6/10 CGPA</p>
-                        </div>
-                        <div class="edu-card reveal">
-                            <div class="edu-year">Ongoing</div>
-                            <h4>Tata Strive — Cybersecurity Program</h4>
-                            <p class="edu-school">Practical training in networking security & ethical hacking</p>
-                            <p class="edu-detail">Lab simulations & attack-defense exercises</p>
-                        </div>
-                        <div class="edu-card reveal">
-                            <div class="edu-year">High School</div>
-                            <h4>Shri Shivaji Secondary & Higher Secondary School</h4>
-                            <p class="edu-school">Nanded, Maharashtra</p>
-                            <p class="edu-detail">62%</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">
-                <span class="section-number">07.</span> Get In Touch
-            </h2>
-            <p class="section-subtitle reveal">
-                Interested in collaborating or have an opportunity? Feel free to reach out!
-            </p>
-            <div class="contact-grid reveal">
-                <div class="contact-info-cards">
-                    <a href="mailto:mangesh.m.phulari@gmail.com" class="contact-card">
-                        <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
-                        <h4>Email</h4>
-                        <p>mangesh.m.phulari@gmail.com</p>
-                    </a>
-                    <a href="tel:+917397924161" class="contact-card">
-                        <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
-                        <h4>Phone</h4>
-                        <p>+91 7397924161</p>
-                    </a>
-                    <a href="https://www.linkedin.com/in/mangeshphulari24" target="_blank" rel="noopener"
-                        class="contact-card">
-                        <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
-                        <h4>LinkedIn</h4>
-                        <p>mangeshphulari24</p>
-                    </a>
-                    <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener" class="contact-card">
-                        <div class="contact-card-icon"><i class="fab fa-github"></i></div>
-                        <h4>GitHub</h4>
-                        <p>MangeshPhulari</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="footer">
-        <div class="container">
-            <div class="footer-content">
-                <a href="#hero" class="footer-logo">
-                    <span class="logo-bracket">&lt;</span>MP<span class="logo-bracket">/&gt;</span>
-                </a>
-                <p class="footer-text">Designed & Built by Mangesh Phulari</p>
-                <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/mangeshphulari24" target="_blank" rel="noopener"
-                        aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/MangeshPhulari" target="_blank" rel="noopener" aria-label="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="mailto:mangesh.m.phulari@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
-                <p class="footer-copy">&copy; 2025 Mangesh Phulari. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
 
     <script src="script.js"></script>
 </body>
